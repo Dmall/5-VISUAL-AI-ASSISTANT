@@ -13,7 +13,7 @@ To develop a Streamlit-based application, Visual Medical Assistant, that integra
 1. Clone the Repository
 ```bash
 git clone <repository-url>
-cd smart-ats-resume-analyzer
+cd 5-VISUAL-AI-ASSISTANT
 ```
 
 2. Create Virtual Environment
